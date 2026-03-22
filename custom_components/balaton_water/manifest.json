@@ -1,0 +1,10 @@
+{
+  "domain": "balaton_water",
+  "name": "Balaton Water (Level & Temperature)",
+  "documentation": "https://github.com/simongergelybank/balaton-water-ha",
+  "dependencies": [],
+  "codeowners": ["@antigravity"],
+  "requirements": [],
+  "version": "1.0.0",
+  "iot_class": "cloud_polling"
+}

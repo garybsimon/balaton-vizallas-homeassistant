@@ -1,0 +1,1 @@
+"""The Balaton Water integration."""
